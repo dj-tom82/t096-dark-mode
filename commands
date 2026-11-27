@@ -1,0 +1,8 @@
+& "$env:USERPROFILE\.platformio\penv\Scripts\platformio.exe" run -e Heltec_t096_companion_radio_ble --target upload  //builds and uploads to attached t096
+
+
+//build to location
+$env:PLATFORMIO_BUILD_DIR="\builds"
+$env:Path += ";\.platformio\penv\Scripts"
+pio run -e Heltec_t096_companion_radio_ble -t clean
+pio run -e Heltec_t096_companion_radio_ble
